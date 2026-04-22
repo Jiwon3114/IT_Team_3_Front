@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&display=swap');
+
+html, body {
+  margin: 0px;
+  width: 100%;
+  background-color: #f6f6f6;
+  display: flex;
+  justify-content: center;
+  font-family: 'Nanum Pen Script';
+}
+
+body {
+  height: 100%;
+}
+
+#root {
+  --socar-blue: #00c8ff; 
+  --bg-gray: #f5f7f9;
+}

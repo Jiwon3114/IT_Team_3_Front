@@ -1,0 +1,31 @@
+/* MainHistory.css */
+.maintenance-container {
+  background: #ffffff;
+  border-radius: 12px;
+}
+
+.timeline-item {
+  position: relative;
+  padding-left: 20px;
+}
+
+.timeline-content {
+  border-left: 3px solid #d1d9e0; /* 기본 선은 연하게 */
+  padding: 10px 0 10px 20px;
+  transition: 0.3s;
+}
+
+.timeline-item:hover .timeline-content {
+  border-left: 3px solid var(--navy-main); /* 마우스 올릴 때만 네이비 강조 */
+}
+
+.part-badge {
+  background-color: #eef2f7;
+  color: var(--navy-main); /* 뱃지 텍스트만 네이비 */
+  font-size: 0.8rem;
+}
+
+.cost.text-red {
+  color: #d32f2f; /* 너무 쨍한 빨강 대신 차분한 레드 */
+  font-weight: 700;
+}
